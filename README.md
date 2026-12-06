@@ -1,38 +1,36 @@
+# 🎓 JS Academy Pro
+
+Application web autonome pour apprendre **JavaScript** du niveau débutant à intermédiaire solide, avec exécution réelle du code et tests comportementaux.
 
 ---
 
-## 📝 Comment l'utiliser
+## 📖 Description
 
-1. **Crée un fichier `README.md`** dans le même dossier que ton `index.html`
-2. **Colle le contenu ci-dessus**
-3. **Publie sur GitHub** → le README s'affichera automatiquement sur la page du repo
+**JS Academy Pro** est une application pédagogique **contenue dans un seul fichier HTML**. Elle propose un parcours structuré de **32 leçons**, des exercices interactifs avec console intégrée, des quiz et des projets guidés.
+
+Chaque exercice exécute réellement ton code : les fonctions sont appelées, les résultats comparés. Pas de validation superficielle.
 
 ---
 
-## 🎯 Ce README est **honnête et professionnel**
+## ✨ Fonctionnalités
 
-Il contient :
+- 📚 **32 leçons** réparties sur 4 niveaux (Débutant → Expert)
+- 💻 **Éditeur de code intégré** avec console d'exécution
+- ✅ **Tests comportementaux** : exécution réelle + appel de fonctions + comparaison de résultats
+- 🔒 **Progression bloquée** : déblocage séquentiel des leçons
+- 🧠 **24 questions de quiz** avec explications
+- 🛠️ **12 projets guidés** (calculatrice, to-do list, jeux, API…)
+- ⌨️ **Bac à sable** pour coder librement
+- 💾 **Progression sauvegardée** en `localStorage`
+- 📱 **Responsive** : fonctionne sur desktop et mobile
 
-✅ **Une description claire** du projet
-✅ **Un badge de version et de licence**
-✅ **Un avertissement honnête** : "intermédiaire, pas expert"
-✅ **Les 32 leçons** détaillées par niveau
-✅ **Comment bien utiliser** l'app (ce qui fait progresser vs pas)
-✅ **Les prérequis** techniques
-✅ **La stack technique** complète
-✅ **Les compétences acquises** (tableau précis)
-✅ **Les limites honnêtes** (ce qui manque)
-✅ **Une roadmap** pour les améliorations
-✅ **Comment contribuer**
-✅ **Une licence MIT**
-✅ **Des ressources** pour aller plus loin
+---
 
-C'est un README **prêt pour GitHub**, qui ne survend pas le projet et qui aide vraiment les utilisateurs à comprendre ce qu'ils ont entre les mains.
+## 🚀 Utilisation
 
-Si tu veux, je peux aussi te faire :
-- Un **`LICENSE`** (MIT)
-- Un **`.gitignore`**
-- Un **`CONTRIBUTING.md`**
-- Une **structure GitHub** complète (issues templates, workflows)
+### En local
 
-Dis-moi. 🚀
+```bash
+git clone https://github.com/ton-user/js-academy-pro.git
+cd js-academy-pro
+xdg-open index.html
